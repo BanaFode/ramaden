@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RAMADEN - Plateforme de Recyclage et Gestion des Déchets</title>
+
+  <style>
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes carousel {
+
+      0%,
+      33.33% {
+        background-image: url('img-gente.jpeg');
+      }
+
+      33.34%,
+      66.66% {
+        background-image: url('img-composant-eau.png');
+      }
+
+      66.67%,
+      100% {
+        background-image: url('img-electronique.png');
+      }
+    }
+
+    .carousel-container {
+      animation: carousel 15s infinite;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50">
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>

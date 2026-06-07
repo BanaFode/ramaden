@@ -1,0 +1,52 @@
+@import "tailwindcss";
+:root {
+  color-scheme: dark;
+  --bg: #020617;
+  --surface: #0f172a;
+  --surface-strong: #111827;
+  --surface-soft: rgba(15, 23, 42, 0.7);
+  --text: #e2e8f0;
+  --text-muted: #94a3b8;
+  --border: rgba(148, 163, 184, 0.18);
+  --primary: #22c55e;
+  --primary-strong: #14b8a6;
+  --primary-soft: rgba(16, 185, 129, 0.18);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, rgba(20, 184, 166, 0.08), transparent 35%),
+    linear-gradient(180deg, #020617 0%, #071422 100%);
+  color: var(--text);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-animation {
+  animation: fade-in 1s ease-out forwards;
+}
+
+.category-card-link {
+  text-decoration: none;
+  color: inherit;
+}

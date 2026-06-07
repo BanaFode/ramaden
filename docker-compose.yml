@@ -1,0 +1,16 @@
+version: '3.8'
+services:
+   backend:
+      build: ./backEnd
+      ports:
+         - '3000:3000'
+      environment:
+         - NODE_ENV=production
+         - PORT=3000
+         - MONGODB_URI=mongodb://host.docker.internal:27017/ramaden
+   frontend:
+      build: ./frontend
+      ports:
+         - '8080:80'
+      depends_on:
+         - backend
